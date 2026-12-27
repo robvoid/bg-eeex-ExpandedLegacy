@@ -1,0 +1,10 @@
+// gsExpandedLegacy —— 简体中文文本
+// 编码：UTF-8（无 BOM）
+
+@1 = ~Expanded Legacy：扩展遗产难度（巴尔/班恩/米尔寇/耶格的遗产）~
+
+@1000 = ~只支持《博德之门 II：增强版》与 EET。~
+@1001 = ~需要 EEex，且务必用 InfinityLoader.exe 启动游戏。~
+
+@1010 = ~[gsExpandedLegacy] 已安装 override/M_GSELEG.lua 与 override/M_GSECFG.lua。~
+@1011 = ~[gsExpandedLegacy] 已写入扩展难度选单（override/UI.MENU + override/GSE_UIL.LUA）：4 个遗产档位。~

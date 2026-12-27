@@ -1,0 +1,17 @@
+// gsExpandedLegacy —— 组件 1：核心
+//
+// 安装内容：
+//   * M_GSELEG.lua（主脚本：三处 EEex 钩子 + 按档位套用/撤销）
+//   * M_GSECFG.lua（可编辑的档位数值表）
+//   * GSE_UIL.LUA + UI.MENU 补丁（扩展难度选单：4 个遗产档位）
+
+// M_ 文件名必须 ≤8 字符（引擎 M_ 自动加载走 Infinity_DoFile，resref 上限 8）：
+//   M_GSELEG = 主脚本（8）
+//   M_GSECFG = 可编辑的档位数值表（8）
+COPY ~gsExpandedLegacy/lua/M_GSELEG.lua~ ~override~
+COPY ~gsExpandedLegacy/lua/M_GSECFG.lua~ ~override~
+
+INCLUDE ~gsExpandedLegacy/components/ui.tpa~
+
+PRINT @1010
+PRINT @1011

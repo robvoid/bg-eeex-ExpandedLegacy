@@ -1,0 +1,51 @@
+// gsExpandedLegacy —— UI 补丁（扩展难度选单）
+//
+// 修改 override/UI.MENU（同时兼容原版 2.6 / 2.7 与 InfinityUI v1.4）：
+//   1) getDifficulty 所在 Lua 块末尾插入 Infinity_DoFile("GSE_UIL")
+//      （GSE_UIL.LUA 覆盖 getDifficulty 并定义下方菜单回调）
+//   2) OPTIONS_GAMEPLAY：onOpen 按存档档位映射滑条位置；难度滑条 settings 5 -> 8；
+//      Done 按钮的选项 12 写入改调 gselegacy_DifficultyDone
+//   3) CHARGEN_DIFFICULTY：difficulties 表追加 3 档；新增 3 行用专用图标 GSELEGDF
+//      （前 7 行仍用原版 GUIDIFFS）；接受角色改调 gselegacy_ChargenDifficulty
+//      （引擎仍传 7=LoB，Lua 侧记 pending 档位）
+//
+// 未装 InfinityUI 或 UI.MENU 结构不符时只打印警告，不中止安装。
+
+COPY ~gsExpandedLegacy/lua/GSE_UIL.LUA~ ~override~
+COPY ~gsExpandedLegacy/bam/GSELEGDF.BAM~ ~override~
+
+ACTION_IF FILE_CONTAINS_EVALUATED (~UI.MENU~ ~GSE_UIL~) BEGIN
+	PRINT ~[gsExpandedLegacy] UI.MENU 已含 GSE_UIL 补丁，跳过~
+END ELSE BEGIN
+	COPY_EXISTING ~UI.MENU~ ~override~
+		// 1) 在 getDifficulty 块结束、OPTIONS_GAMEPLAY 菜单定义之前载入 GSE_UIL
+		REPLACE_TEXTUALLY ~return text\([%WNL%%MNL%%LNL%]+\)end\([%WNL%%MNL%%LNL%]+\)`\([%WNL%%MNL%%LNL%]+\)menu\([%WNL%%MNL%%LNL%]+\){\([%WNL%%MNL%%LNL%]+\)\([ %TAB%]*name[ %TAB%]+'OPTIONS_GAMEPLAY'\)~ ~return text\1end\2Infinity_DoFile("GSE_UIL") -- gse_ui\2`\3menu\4{\5\6~
+		// 2) OPTIONS_GAMEPLAY onOpen：按存档档位修正滑条位置
+		REPLACE_TEXTUALLY ~difficultySLDR = Infinity_GetOption(12, panelID)~ ~difficultySLDR = gselegacy_DifficultyOpen(Infinity_GetOption(12, panelID))~
+		// 3) 难度滑条：settings 5 -> 8（用紧随其后的 difficulty 专属 enabled 行定位）
+		REPLACE_TEXTUALLY ~\(settings[ %TAB%]+5\)\([ %TAB%%WNL%%MNL%%LNL%]*pad[ %TAB%0-9%WNL%%MNL%%LNL%]*enabled "Infinity_GetOption(59, 8) == 0 and toggleTitles\[1\]\[4\] == 0"\)~ ~settings%TAB%8\2~
+		// 4) Done 按钮：接管选项 12 的写入
+		REPLACE_TEXTUALLY ~Infinity_ChangeOption( 12, difficultySLDR \+ 1, panelID)~ ~gselegacy_DifficultyDone(difficultySLDR, panelID)~
+		// 4b) 遗产难度锁定态（选项 59 != 0）：保留原版隐藏滑条，但固定标签按存档档位显示正确分支
+		REPLACE_TEXTUALLY ~lua "getDifficulty(5)"~ ~lua "gselegacy_LockedDifficulty()"~
+		// 5) CHARGEN_DIFFICULTY：difficulties 表末尾追加 3 档
+		REPLACE_TEXTUALLY ~\(DIFFICULTY_LABEL_LEGACYOFBHAAL"[ %TAB%]*,[ %TAB%]*description[ %TAB%]*=[ %TAB%]*"DIFFICULTY_DESCRIPTION_LEGACYOFBHAAL[^"%LNL%]*"}[ %TAB%]*,[ %TAB%]*\)\([%WNL%%MNL%%LNL%]+\)\([ %TAB%]*}\)~ ~\1\2%TAB%{name = "GSE_DIFF_LABEL_BANE", description = "GSE_DIFF_DESC_BANE"},\2%TAB%{name = "GSE_DIFF_LABEL_MYRKUL", description = "GSE_DIFF_DESC_MYRKUL"},\2%TAB%{name = "GSE_DIFF_LABEL_JERGAL", description = "GSE_DIFF_DESC_JERGAL"},\2\3~
+		// 6) 图标：前 7 行用 GUIDIFFS，新增三行切到 GSELEGDF（帧 0/1/2）
+		REPLACE_TEXTUALLY ~bam "GUIDIFFS"\([%WNL%%MNL%%LNL%]+\)\([ %TAB%]*frame lua "\)rowNumber-1"~ ~bam lua "gselegacy_DiffBam(rowNumber)"\1\2gselegacy_DiffIcon(rowNumber)"~
+		// 7) 接受角色：把引擎难度钳到 7（LoB）并记下 pending 档位
+		REPLACE_TEXTUALLY ~createCharScreen:AcceptCharacter(currentDifficulty)~ ~createCharScreen:AcceptCharacter(gselegacy_ChargenDifficulty(currentDifficulty))~
+		REPLACE_TEXTUALLY ~dwSystemCall('createCharScreen:AcceptCharacter',[ %TAB%]*nil[ %TAB%]*,[ %TAB%]*currentDifficulty)~ ~dwSystemCall('createCharScreen:AcceptCharacter', nil, gselegacy_ChargenDifficulty(currentDifficulty))~
+
+		COUNT_REGEXP_INSTANCES ~Infinity_DoFile("GSE_UIL")~ gse_ui_loader
+		COUNT_REGEXP_INSTANCES ~gselegacy_DifficultyOpen~ gse_ui_open
+		COUNT_REGEXP_INSTANCES ~gselegacy_DifficultyDone~ gse_ui_done
+		COUNT_REGEXP_INSTANCES ~settings%TAB%8~ gse_ui_slider
+		COUNT_REGEXP_INSTANCES ~GSE_DIFF_LABEL_BANE~ gse_ui_row
+		COUNT_REGEXP_INSTANCES ~gselegacy_DiffBam~ gse_ui_iconbam
+		COUNT_REGEXP_INSTANCES ~gselegacy_DiffIcon~ gse_ui_icon
+		COUNT_REGEXP_INSTANCES ~gselegacy_ChargenDifficulty~ gse_ui_chg
+		COUNT_REGEXP_INSTANCES ~gselegacy_LockedDifficulty~ gse_ui_lock
+		PATCH_IF (gse_ui_loader != 1) OR (gse_ui_open != 1) OR (gse_ui_done != 1) OR (gse_ui_slider < 1) OR (gse_ui_row != 1) OR (gse_ui_iconbam != 1) OR (gse_ui_icon != 1) OR (gse_ui_chg < 1) OR (gse_ui_lock != 1) BEGIN
+			PATCH_WARN ~[gsExpandedLegacy] UI.MENU 替换计数异常：loader=%gse_ui_loader%（预期1） open=%gse_ui_open%（1） done=%gse_ui_done%（1） slider=%gse_ui_slider%（至少1） row=%gse_ui_row%（1） iconbam=%gse_ui_iconbam%（1） icon=%gse_ui_icon%（1） chargen=%gse_ui_chg%（至少1） lock=%gse_ui_lock%（1）~
+		END
+END

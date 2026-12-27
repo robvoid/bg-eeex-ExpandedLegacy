@@ -1,0 +1,10 @@
+// gsExpandedLegacy —— English text
+// Encoding: UTF-8 (no BOM)
+
+@1 = ~Expanded Legacy: extended Legacy difficulties (Bane / Myrkul / Jergal's Legacy)~
+
+@1000 = ~Only supported on Baldur's Gate II: Enhanced Edition and EET.~
+@1001 = ~Requires EEex; the game must be started with InfinityLoader.exe.~
+
+@1010 = ~[gsExpandedLegacy] Installed override/M_GSELEG.lua and override/M_GSECFG.lua.~
+@1011 = ~[gsExpandedLegacy] Patched the extended difficulty menu (override/UI.MENU + override/GSE_UIL.LUA): 4 legacy tiers.~

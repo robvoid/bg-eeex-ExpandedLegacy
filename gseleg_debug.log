@@ -1,0 +1,406 @@
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] resolveActiveTier global=2 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] SetTier(0) writeGlobal=true readback=0
+[gseleg] resolveActiveTier global=0 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] done pos=5 tier=1 gel=true
+[gseleg-ui] done pos=6 tier=2 gel=true
+[gseleg-ui] done pos=7 tier=3 gel=true
+[gseleg-ui] done pos=8 tier=4 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=4 gel=true
+[gseleg-ui] chargen cur=7 gel=true
+[gseleg-ui] chargen cur=8 gel=true
+[gseleg-ui] chargen cur=9 gel=true
+[gseleg-ui] chargen cur=10 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] locked tier=0 raw=0 gel=true pending=nil
+[gseleg-ui] locked tier=1 raw=1 gel=true pending=nil
+[gseleg-ui] locked tier=2 raw=2 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=3 gel=true pending=nil
+[gseleg-ui] locked tier=4 raw=4 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=0 gel=true pending=3
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=9 gel=false
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] resolveActiveTier global=2 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] SetTier(0) writeGlobal=true readback=0
+[gseleg] resolveActiveTier global=0 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] done pos=5 tier=1 gel=true
+[gseleg-ui] done pos=6 tier=2 gel=true
+[gseleg-ui] done pos=7 tier=3 gel=true
+[gseleg-ui] done pos=8 tier=4 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=4 gel=true
+[gseleg-ui] chargen cur=7 gel=true
+[gseleg-ui] chargen cur=8 gel=true
+[gseleg-ui] chargen cur=9 gel=true
+[gseleg-ui] chargen cur=10 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] locked tier=0 raw=0 gel=true pending=nil
+[gseleg-ui] locked tier=1 raw=1 gel=true pending=nil
+[gseleg-ui] locked tier=2 raw=2 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=3 gel=true pending=nil
+[gseleg-ui] locked tier=4 raw=4 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=0 gel=true pending=3
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=9 gel=false
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] resolveActiveTier global=2 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] SetTier(0) writeGlobal=true readback=0
+[gseleg] resolveActiveTier global=0 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] done pos=5 tier=1 gel=true
+[gseleg-ui] done pos=6 tier=2 gel=true
+[gseleg-ui] done pos=7 tier=3 gel=true
+[gseleg-ui] done pos=8 tier=4 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=4 gel=true
+[gseleg-ui] chargen cur=7 gel=true
+[gseleg-ui] chargen cur=8 gel=true
+[gseleg-ui] chargen cur=9 gel=true
+[gseleg-ui] chargen cur=10 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] locked tier=0 raw=0 gel=true pending=nil
+[gseleg-ui] locked tier=1 raw=1 gel=true pending=nil
+[gseleg-ui] locked tier=2 raw=2 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=3 gel=true pending=nil
+[gseleg-ui] locked tier=4 raw=4 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=0 gel=true pending=3
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=9 gel=false
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] resolveActiveTier global=2 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] SetTier(0) writeGlobal=true readback=0
+[gseleg] resolveActiveTier global=0 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] done pos=5 tier=1 gel=true
+[gseleg-ui] done pos=6 tier=2 gel=true
+[gseleg-ui] done pos=7 tier=3 gel=true
+[gseleg-ui] done pos=8 tier=4 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=4 gel=true
+[gseleg-ui] chargen cur=7 gel=true
+[gseleg-ui] chargen cur=8 gel=true
+[gseleg-ui] chargen cur=9 gel=true
+[gseleg-ui] chargen cur=10 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] locked tier=0 raw=0 gel=true pending=nil
+[gseleg-ui] locked tier=1 raw=1 gel=true pending=nil
+[gseleg-ui] locked tier=2 raw=2 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=3 gel=true pending=nil
+[gseleg-ui] locked tier=4 raw=4 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=0 gel=true pending=3
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=9 gel=false
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] resolveActiveTier global=2 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] SetTier(0) writeGlobal=true readback=0
+[gseleg] resolveActiveTier global=0 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] done pos=5 tier=1 gel=true
+[gseleg-ui] done pos=6 tier=2 gel=true
+[gseleg-ui] done pos=7 tier=3 gel=true
+[gseleg-ui] done pos=8 tier=4 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=4 gel=true
+[gseleg-ui] chargen cur=7 gel=true
+[gseleg-ui] chargen cur=8 gel=true
+[gseleg-ui] chargen cur=9 gel=true
+[gseleg-ui] chargen cur=10 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] locked tier=0 raw=0 gel=true pending=nil
+[gseleg-ui] locked tier=1 raw=1 gel=true pending=nil
+[gseleg-ui] locked tier=2 raw=2 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=3 gel=true pending=nil
+[gseleg-ui] locked tier=4 raw=4 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=0 gel=true pending=3
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=9 gel=false
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] resolveActiveTier global=2 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] SetTier(0) writeGlobal=true readback=0
+[gseleg] resolveActiveTier global=0 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] done pos=5 tier=1 gel=true
+[gseleg-ui] done pos=6 tier=2 gel=true
+[gseleg-ui] done pos=7 tier=3 gel=true
+[gseleg-ui] done pos=8 tier=4 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=4 gel=true
+[gseleg-ui] chargen cur=7 gel=true
+[gseleg-ui] chargen cur=8 gel=true
+[gseleg-ui] chargen cur=9 gel=true
+[gseleg-ui] chargen cur=10 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] locked tier=0 raw=0 gel=true pending=nil
+[gseleg-ui] locked tier=1 raw=1 gel=true pending=nil
+[gseleg-ui] locked tier=2 raw=2 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=3 gel=true pending=nil
+[gseleg-ui] locked tier=4 raw=4 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=0 gel=true pending=3
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=9 gel=false
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] resolveActiveTier global=2 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] SetTier(0) writeGlobal=true readback=0
+[gseleg] resolveActiveTier global=0 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] done pos=5 tier=1 gel=true
+[gseleg-ui] done pos=6 tier=2 gel=true
+[gseleg-ui] done pos=7 tier=3 gel=true
+[gseleg-ui] done pos=8 tier=4 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=4 gel=true
+[gseleg-ui] chargen cur=7 gel=true
+[gseleg-ui] chargen cur=8 gel=true
+[gseleg-ui] chargen cur=9 gel=true
+[gseleg-ui] chargen cur=10 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] locked tier=0 raw=0 gel=true pending=nil
+[gseleg-ui] locked tier=1 raw=1 gel=true pending=nil
+[gseleg-ui] locked tier=2 raw=2 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=3 gel=true pending=nil
+[gseleg-ui] locked tier=4 raw=4 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=0 gel=true pending=3
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=9 gel=false
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] resolveActiveTier global=2 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] SetTier(0) writeGlobal=true readback=0
+[gseleg] resolveActiveTier global=0 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] done pos=5 tier=1 gel=true
+[gseleg-ui] done pos=6 tier=2 gel=true
+[gseleg-ui] done pos=7 tier=3 gel=true
+[gseleg-ui] done pos=8 tier=4 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=4 gel=true
+[gseleg-ui] chargen cur=7 gel=true
+[gseleg-ui] chargen cur=8 gel=true
+[gseleg-ui] chargen cur=9 gel=true
+[gseleg-ui] chargen cur=10 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] locked tier=0 raw=0 gel=true pending=nil
+[gseleg-ui] locked tier=1 raw=1 gel=true pending=nil
+[gseleg-ui] locked tier=2 raw=2 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=3 gel=true pending=nil
+[gseleg-ui] locked tier=4 raw=4 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=0 gel=true pending=3
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=9 gel=false
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] resolveActiveTier global=2 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] SetTier(0) writeGlobal=true readback=0
+[gseleg] resolveActiveTier global=0 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] done pos=5 tier=1 gel=true
+[gseleg-ui] done pos=6 tier=2 gel=true
+[gseleg-ui] done pos=7 tier=3 gel=true
+[gseleg-ui] done pos=8 tier=4 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=4 gel=true
+[gseleg-ui] chargen cur=7 gel=true
+[gseleg-ui] chargen cur=8 gel=true
+[gseleg-ui] chargen cur=9 gel=true
+[gseleg-ui] chargen cur=10 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] locked tier=0 raw=0 gel=true pending=nil
+[gseleg-ui] locked tier=1 raw=1 gel=true pending=nil
+[gseleg-ui] locked tier=2 raw=2 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=3 gel=true pending=nil
+[gseleg-ui] locked tier=4 raw=4 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=0 gel=true pending=3
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=9 gel=false
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] resolveActiveTier global=2 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] SetTier(0) writeGlobal=true readback=0
+[gseleg] resolveActiveTier global=0 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] done pos=5 tier=1 gel=true
+[gseleg-ui] done pos=6 tier=2 gel=true
+[gseleg-ui] done pos=7 tier=3 gel=true
+[gseleg-ui] done pos=8 tier=4 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=4 gel=true
+[gseleg-ui] chargen cur=7 gel=true
+[gseleg-ui] chargen cur=8 gel=true
+[gseleg-ui] chargen cur=9 gel=true
+[gseleg-ui] chargen cur=10 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] locked tier=0 raw=0 gel=true pending=nil
+[gseleg-ui] locked tier=1 raw=1 gel=true pending=nil
+[gseleg-ui] locked tier=2 raw=2 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=3 gel=true pending=nil
+[gseleg-ui] locked tier=4 raw=4 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=0 gel=true pending=3
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=9 gel=false
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] resolveActiveTier global=2 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] SetTier(0) writeGlobal=true readback=0
+[gseleg] resolveActiveTier global=0 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] done pos=5 tier=1 gel=true
+[gseleg-ui] done pos=6 tier=2 gel=true
+[gseleg-ui] done pos=7 tier=3 gel=true
+[gseleg-ui] done pos=8 tier=4 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=4 gel=true
+[gseleg-ui] chargen cur=7 gel=true
+[gseleg-ui] chargen cur=8 gel=true
+[gseleg-ui] chargen cur=9 gel=true
+[gseleg-ui] chargen cur=10 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] locked tier=0 raw=0 gel=true pending=nil
+[gseleg-ui] locked tier=1 raw=1 gel=true pending=nil
+[gseleg-ui] locked tier=2 raw=2 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=3 gel=true pending=nil
+[gseleg-ui] locked tier=4 raw=4 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=0 gel=true pending=3
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=9 gel=false
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] resolveActiveTier global=2 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] SetTier(0) writeGlobal=true readback=0
+[gseleg] resolveActiveTier global=0 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] done pos=5 tier=1 gel=true
+[gseleg-ui] done pos=6 tier=2 gel=true
+[gseleg-ui] done pos=7 tier=3 gel=true
+[gseleg-ui] done pos=8 tier=4 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=4 gel=true
+[gseleg-ui] chargen cur=7 gel=true
+[gseleg-ui] chargen cur=8 gel=true
+[gseleg-ui] chargen cur=9 gel=true
+[gseleg-ui] chargen cur=10 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] locked tier=0 raw=0 gel=true pending=nil
+[gseleg-ui] locked tier=1 raw=1 gel=true pending=nil
+[gseleg-ui] locked tier=2 raw=2 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=3 gel=true pending=nil
+[gseleg-ui] locked tier=4 raw=4 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=0 gel=true pending=3
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=9 gel=false
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] resolveActiveTier global=2 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] SetTier(0) writeGlobal=true readback=0
+[gseleg] resolveActiveTier global=0 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] done pos=5 tier=1 gel=true
+[gseleg-ui] done pos=6 tier=2 gel=true
+[gseleg-ui] done pos=7 tier=3 gel=true
+[gseleg-ui] done pos=8 tier=4 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=4 gel=true
+[gseleg-ui] chargen cur=7 gel=true
+[gseleg-ui] chargen cur=8 gel=true
+[gseleg-ui] chargen cur=9 gel=true
+[gseleg-ui] chargen cur=10 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] locked tier=0 raw=0 gel=true pending=nil
+[gseleg-ui] locked tier=1 raw=1 gel=true pending=nil
+[gseleg-ui] locked tier=2 raw=2 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=3 gel=true pending=nil
+[gseleg-ui] locked tier=4 raw=4 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=0 gel=true pending=3
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=9 gel=false
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] resolveActiveTier global=2 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg] SetTier(0) writeGlobal=true readback=0
+[gseleg] resolveActiveTier global=0 pending=nil
+[gseleg] resolveActiveTier global=1 pending=nil
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] done pos=5 tier=1 gel=true
+[gseleg-ui] done pos=6 tier=2 gel=true
+[gseleg-ui] done pos=7 tier=3 gel=true
+[gseleg-ui] done pos=8 tier=4 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=4 gel=true
+[gseleg-ui] chargen cur=7 gel=true
+[gseleg-ui] chargen cur=8 gel=true
+[gseleg-ui] chargen cur=9 gel=true
+[gseleg-ui] chargen cur=10 gel=true
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] locked tier=0 raw=0 gel=true pending=nil
+[gseleg-ui] locked tier=1 raw=1 gel=true pending=nil
+[gseleg-ui] locked tier=2 raw=2 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=3 gel=true pending=nil
+[gseleg-ui] locked tier=4 raw=4 gel=true pending=nil
+[gseleg-ui] locked tier=3 raw=0 gel=true pending=3
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] GSE_UIL loaded
+[gseleg-ui] chargen cur=9 gel=false
